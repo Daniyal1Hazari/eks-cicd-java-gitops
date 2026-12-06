@@ -5,6 +5,7 @@ kind: Kustomization
 resources:
   - deployment.yaml
   - service.yaml
+  - ingress.yaml
 
 images:
   - name: 769455123537.dkr.ecr.ap-south-1.amazonaws.com/eks-cicd-java-app
