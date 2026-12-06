@@ -1,1 +1,44 @@
-hi
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.old
+*~
+
+# Logs
+*.log
+logs/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+secrets.yaml
+secret.yaml
+
+# Terraform local files (if Terraform is added later)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Kubernetes generated files
+*.kubeconfig
+kubeconfig
