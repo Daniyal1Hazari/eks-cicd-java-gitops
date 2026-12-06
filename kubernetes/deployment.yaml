@@ -1,5 +1,4 @@
 
-
 apiVersion: apps/v1
 kind: Deployment
 
@@ -26,6 +25,20 @@ spec:
         - name: java-homepage
           image: 769455123537.dkr.ecr.ap-south-1.amazonaws.com/eks-cicd-java-app:REPLACE_WITH_IMAGE_TAG
           imagePullPolicy: Always
+
+          env:
+            - name: POD_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+            - name: POD_IP
+              valueFrom:
+                fieldRef:
+                  fieldPath: status.podIP
+            - name: NODE_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: spec.nodeName
 
           ports:
             - name: http
