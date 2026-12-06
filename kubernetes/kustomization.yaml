@@ -1,0 +1,12 @@
+
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - deployment.yaml
+  - service.yaml
+
+images:
+  - name: 769455123537.dkr.ecr.ap-south-1.amazonaws.com/eks-cicd-java-app
+    newName: 769455123537.dkr.ecr.ap-south-1.amazonaws.com/eks-cicd-java-app
+    newTag: REPLACE_WITH_IMAGE_TAG
