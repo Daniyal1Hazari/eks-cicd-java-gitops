@@ -1,1 +1,41 @@
 
+
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: java-homepage
+  namespace: default
+  labels:
+    app: java-homepage
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: java-homepage
+
+  template:
+    metadata:
+      labels:
+        app: java-homepage
+
+    spec:
+      containers:
+        - name: java-homepage
+          image: 769455123537.dkr.ecr.ap-south-1.amazonaws.com/eks-cicd-java-app:REPLACE_WITH_IMAGE_TAG
+          imagePullPolicy: Always
+
+          ports:
+            - name: http
+              containerPort: 8080
+              protocol: TCP
+
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
