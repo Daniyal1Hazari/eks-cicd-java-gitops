@@ -10,4 +10,4 @@ resources:
 images:
   - name: 769455123537.dkr.ecr.ap-south-1.amazonaws.com/eks-cicd-java-app
     newName: 769455123537.dkr.ecr.ap-south-1.amazonaws.com/eks-cicd-java-app
-    newTag: 8e204c302e655ce7382fba23194ce2621ef9a9ea
+    newTag: 9741a8e15479792c204898c4fab2df4d00e23103
