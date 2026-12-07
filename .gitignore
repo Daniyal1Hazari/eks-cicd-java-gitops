@@ -12,7 +12,6 @@ Desktop.ini
 *.tmp
 
 # Temporary and backup files
-*.tmp
 *.bak
 *.old
 *~
@@ -33,12 +32,12 @@ secrets/
 secrets.yaml
 secret.yaml
 
-# Terraform local files (if Terraform is added later)
+# Terraform local files
 .terraform/
 *.tfstate
 *.tfstate.*
 *.tfplan
 
-# Kubernetes generated files
+# Kubernetes local configuration
 *.kubeconfig
 kubeconfig
