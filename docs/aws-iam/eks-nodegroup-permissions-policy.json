@@ -1,0 +1,22 @@
+{
+  "policy_type": "AWS_MANAGED_POLICY_REFERENCES",
+  "role_purpose": "Amazon EKS managed node group IAM role",
+  "policies": [
+    {
+      "policy_name": "AmazonEKSWorkerNodePolicy",
+      "policy_arn": "arn:aws:iam::aws:policy/AmazonEKSWorkerNodePolicy",
+      "purpose": "Allows worker nodes to connect to and register with the EKS cluster."
+    },
+    {
+      "policy_name": "AmazonEC2ContainerRegistryPullOnly",
+      "policy_arn": "arn:aws:iam::aws:policy/AmazonEC2ContainerRegistryPullOnly",
+      "purpose": "Allows worker nodes to pull container images from Amazon ECR."
+    },
+    {
+      "policy_name": "AmazonEKS_CNI_Policy",
+      "policy_arn": "arn:aws:iam::aws:policy/AmazonEKS_CNI_Policy",
+      "purpose": "Provides permissions for the Amazon VPC CNI plugin to manage pod networking."
+    }
+  ],
+  "note": "These are AWS-managed policy references for documenting node group permissions. Verify the actual policies attached to the deployed node group IAM role before treating this list as the live configuration. The VPC CNI policy can alternatively be assigned to a dedicated IAM role for the VPC CNI add-on."
+}
