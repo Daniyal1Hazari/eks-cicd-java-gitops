@@ -1,0 +1,9 @@
+{
+  "policy_type": "AWS_CONTROLLER_POLICY_REFERENCE",
+  "role_purpose": "AWS Load Balancer Controller",
+  "policy_name": "AWSLoadBalancerControllerIAMPolicy",
+  "controller_version_reference": "v2.14.1",
+  "policy_source": "https://raw.githubusercontent.com/kubernetes-sigs/aws-load-balancer-controller/v2.14.1/docs/install/iam_policy.json",
+  "management": "Customer-managed IAM policy",
+  "note": "This file references the official AWS Load Balancer Controller IAM policy. It does not contain the policy document itself. Use the policy version matching the controller actually deployed."
+}
