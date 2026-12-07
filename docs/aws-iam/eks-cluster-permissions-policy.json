@@ -1,0 +1,9 @@
+{
+  "policy_type": "AWS_MANAGED_POLICY_REFERENCE",
+  "role_purpose": "Amazon EKS cluster IAM role",
+  "policy_name": "AmazonEKSClusterPolicy",
+  "policy_arn": "arn:aws:iam::aws:policy/AmazonEKSClusterPolicy",
+  "management": "AWS managed",
+  "note": "The permissions document is maintained by AWS. This file records the policy attached to the EKS cluster role; it is not a copy of the live AWS policy document.",
+  "official_reference": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonEKSClusterPolicy.html"
+}
